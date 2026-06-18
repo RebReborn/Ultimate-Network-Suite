@@ -1,0 +1,8 @@
+customtkinter
+requests
+speedtest-cli
+psutil
+python-whois
+folium
+pystray
+Pillow
